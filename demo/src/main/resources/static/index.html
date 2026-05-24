@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Portfólio | Desenvolvedor Backend</title>
+    <title>Arthur Mendes | Portfólio</title>
+    <!-- Adicionando a fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -11,19 +13,23 @@
         <div class="container">
             <h1>Arthur Mendes</h1>
             <p>Desenvolvedor Java | Spring Boot | SQL</p>
+            <nav>
+                <a href="#sobre" style="color: white; margin-right: 15px;">Sobre</a>
+                <a href="#projetos-secao" style="color: white; margin-right: 15px;">Projetos</a>
+                <a href="#contato" style="color: white; font-weight: bold; text-decoration: underline;">Contato</a>
+            </nav>
         </div>
     </header>
 
     <main class="container">
         <section id="sobre">
             <h2>Sobre Mim</h2>
-            <p>Estudante de Análise e Desenvolvimento de Sistemas focado na criação de aplicações robustas e escaláveis utilizando o ecossistema Java. Desenvolvo APIs REST eficientes e busco sempre aplicar as melhores práticas de código limpo.</p>
+            <p>Estudante de Análise e Desenvolvimento de Sistemas focado na criação de aplicações robustas e escaláveis utilizando o ecossistema Java.</p>
         </section>
 
         <section id="projetos-secao">
             <h2>Meus Projetos</h2>
-            <div id="lista-projetos" class="grid-projetos">
-                </div>
+            <div id="lista-projetos" class="grid-projetos"></div>
         </section>
 
         <section id="contato">
@@ -37,10 +43,6 @@
             <p id="resposta-formulario"></p>
         </section>
     </main>
-
-    <footer>
-        <p>&copy; 2026 Arthur Mendes. Todos os direitos reservados.</p>
-    </footer>
 
     <script src="js/script.js"></script>
 </body>
